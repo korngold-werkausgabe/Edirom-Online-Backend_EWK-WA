@@ -50,6 +50,7 @@
         <entry key="mobile.ConcordanceNavigator_freeExploration" value="Freies Erkunden"/>
         <entry key="mobile.Views_noViewAvailable" value="Für dieses Dokument ist noch keine Ansicht verfügbar"/>
         <entry key="mobile.Views_viewNotAvailable" value="Diese Ansicht steht bisher nicht im mobilen Modus zur Verfügung"/>
+        <entry key="mobile.Views_sendToDevice" value="An anderes Gerät senden"/>
         <entry key="mobile.ImageView_page" value="Seite"/>
         <entry key="mobile.ImageView_selectAllVoices" value="Alle Stimmen"/>
         <entry key="mobile.ImageView_noMeasureInSelectedVoices" value="Kein Takt in den ausgewählten Stimmen"/>
@@ -124,6 +125,7 @@
 
         <entry key="view.window.HelpWindow_Title" value="Hilfe"/>
         <entry key="view.window.TopBar_View" value="Ansicht"/>
+        <entry key="view.window.Window_sendToDevice" value="An anderes Gerät senden"/>
 
         <entry key="view.window.concordanceNavigator.ConcordanceNavigator_Title" value="Konkordanzen"/>
         <entry key="view.window.concordanceNavigator.ConcordanceNavigator_Show" value="Anzeigen"/>

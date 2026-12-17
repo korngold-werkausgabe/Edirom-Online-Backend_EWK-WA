@@ -50,6 +50,7 @@
         <entry key="mobile.ConcordanceNavigator_freeExploration" value="Free exploration"/>
         <entry key="mobile.Views_noViewAvailable" value="No view available for this document yet"/>
         <entry key="mobile.Views_viewNotAvailable" value="This view is not available in mobile mode yet"/>
+        <entry key="mobile.Views_sendToDevice" value="Send to another device"/>
         <entry key="mobile.ImageView_page" value="Page"/>
         <entry key="mobile.ImageView_selectAllVoices" value="All parts"/>
         <entry key="mobile.ImageView_noMeasureInSelectedVoices" value="No measure in the selected parts"/>
@@ -124,6 +125,7 @@
         
         <entry key="view.window.HelpWindow_Title" value="Help"/>
         <entry key="view.window.TopBar_View" value="View"/>
+        <entry key="view.window.Window_sendToDevice" value="Send to another device"/>
         
         <entry key="view.window.concordanceNavigator.ConcordanceNavigator_Title" value="Concordances"/>
         <entry key="view.window.concordanceNavigator.ConcordanceNavigator_Show" value="Show"/>
